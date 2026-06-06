@@ -33,7 +33,7 @@ El proyecto fue desarrollado a partir del caso de Llanquihue Tour, abordando pro
 1. Clona el repositorio desde GitHub:
 
 ```bash
-https://github.com/ariel-malo/LlanquihueTour.git
+https://github.com/ariel-malo/LlanquihueTour-master.git
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
