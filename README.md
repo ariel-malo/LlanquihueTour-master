@@ -44,7 +44,7 @@ https://github.com/ariel-malo/LlanquihueTour-master.git
 
 ---
 
-**Repositorio GitHub:** \[https://github.com/ariel-malo/LlanquihueTour]
+**Repositorio GitHub:** \[https://github.com/ariel-malo/LlanquihueTour-master]
 **Fecha de entrega:** \[08/06/2026]
 
 ---
