@@ -11,7 +11,7 @@ Actividad sumativa – Desarrollo Orientado a Objetos I
 ## 📘 Descripción general del sistema
 Este proyecto corresponde a la Evaluación Sumativa 1 de la asignatura *Desarrollo Orientado a Objetos I*. Se trata de un sistema orientado a objetos desarrollado en Java, cuyo objetivo es modelar y gestionar entidades representativas de un dominio real, aplicando los principios de composicion encapsulamiento y buenas practicas como por ejemplo separar clases en diferentes package(app,model), uso del metodo toString()
 
-El proyecto fue desarrollado a partir del caso de Llanquihue Tour, abordando problemáticas reales y proponiendo una solución estructurada, modular y reutilizable.
+El proyecto fue desarrollado a partir del caso de Llanquihue Tour, Utilizando lo aprendido en clases para desarrollar una solucion a la problematica presentada.
 
 ---
 
@@ -20,7 +20,8 @@ El proyecto fue desarrollado a partir del caso de Llanquihue Tour, abordando pro
 ```plaintext
 📁 src/
 ├── app/         # Clase principal con el método main
-├── model/       # Clases de dominio (Persona, Empleado, cliente, .)
+├── model/       # Clases de dominio (Persona, Empleado, cliente, Identificacion.)
+
 
 ````
 
